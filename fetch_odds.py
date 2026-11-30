@@ -15,7 +15,9 @@ from __future__ import annotations
 
 import argparse
 import os
+import sys
 import time
+from tempfile import NamedTemporaryFile
 from pathlib import Path
 
 import pandas as pd
@@ -24,7 +26,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-ODDS_API_KEY  = os.getenv("ODDS_API_KEY", "")
+ODDS_API_KEY  = os.getenv("ODDS_API_KEY", "").strip()
 ODDS_API_BASE = "https://api.the-odds-api.com/v4"
 SPORT_KEY     = "soccer_spain_la_liga"
 
@@ -38,7 +40,63 @@ MAX_AGE_HOURS = 20
 # Emit a console warning when monthly quota falls this low.
 QUOTA_WARN_THRESHOLD = 50
 
-Path("data_files/raw").mkdir(parents=True, exist_ok=True)
+ODDS_COLUMNS = [
+    "Date",
+    "HomeTeam",
+    "AwayTeam",
+    "Bookmaker",
+    "HomeWinOdds",
+    "DrawOdds",
+    "AwayWinOdds",
+]
+
+
+class OddsUnavailable(RuntimeError):
+    """The configured odds feed is unavailable."""
+
+
+def _write_odds(df: pd.DataFrame) -> None:
+    output = Path(OUT_PATH)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=output.parent, delete=False) as handle:
+        pending = Path(handle.name)
+    try:
+        df.to_csv(pending, index=False)
+        pending.replace(output)
+    finally:
+        pending.unlink(missing_ok=True)
+
+
+def _request_odds(regions: str, markets: str, bookmakers: str) -> requests.Response:
+    if not ODDS_API_KEY:
+        raise OddsUnavailable("ODDS_API_KEY is missing.")
+
+    try:
+        response = requests.get(
+            f"{ODDS_API_BASE}/sports/{SPORT_KEY}/odds",
+            params={
+                "apiKey": ODDS_API_KEY,
+                "regions": regions,
+                "markets": markets,
+                "oddsFormat": "decimal",
+                "bookmakers": bookmakers,
+            },
+            timeout=20,
+        )
+    except (requests.ConnectionError, requests.Timeout) as exc:
+        raise OddsUnavailable(f"The Odds API could not be reached ({type(exc).__name__}).") from None
+
+    status = response.status_code
+    if status in (401, 403):
+        raise OddsUnavailable(
+            f"The Odds API rejected access (HTTP {status}). Check ODDS_API_KEY "
+            "and the subscription's status and remaining usage credits."
+        )
+    if status == 429 or 500 <= status < 600:
+        raise OddsUnavailable(f"The Odds API is temporarily unavailable (HTTP {status}).")
+    if not 200 <= status < 300:
+        raise RuntimeError(f"The Odds API returned unexpected HTTP {status}.")
+    return response
 
 
 def _is_fresh(path: str = OUT_PATH, max_age_hours: int = MAX_AGE_HOURS) -> bool:
@@ -71,23 +129,7 @@ def fetch_upcoming_odds(
         )
         return pd.read_csv(OUT_PATH)
 
-    if not ODDS_API_KEY:
-        raise EnvironmentError(
-            "ODDS_API_KEY not set. Copy .env.example to .env and add your key."
-        )
-
-    resp = requests.get(
-        f"{ODDS_API_BASE}/sports/{SPORT_KEY}/odds",
-        params={
-            "apiKey":       ODDS_API_KEY,
-            "regions":      regions,
-            "markets":      markets,
-            "oddsFormat":   "decimal",
-            "bookmakers":   bookmakers,
-        },
-        timeout=20,
-    )
-    resp.raise_for_status()
+    resp = _request_odds(regions, markets, bookmakers)
 
     # Log remaining quota from response headers
     remaining_raw = resp.headers.get("x-requests-remaining", "?")
@@ -103,10 +145,12 @@ def fetch_upcoming_odds(
     except (TypeError, ValueError):
         pass
 
-    games = resp.json()
-    if not games:
-        print("  No upcoming odds returned. Off-season or no active markets.")
-        return pd.DataFrame()
+    try:
+        games = resp.json()
+    except ValueError:
+        raise RuntimeError("The Odds API returned invalid JSON.") from None
+    if not isinstance(games, list):
+        raise RuntimeError("The Odds API returned an unexpected odds payload.")
 
     rows = []
     for game in games:
@@ -129,24 +173,8 @@ def fetch_upcoming_odds(
                     "AwayWinOdds":  prices.get(away),
                 })
 
-    # Keep a stable schema when games exist but the requested bookmakers have
-    # no active h2h markets (common during the off-season).  Without explicit
-    # columns, an empty ``rows`` list produces a zero-column DataFrame and the
-    # implied-probability calculation raises KeyError.
-    df = pd.DataFrame(
-        rows,
-        columns=[
-            "Date",
-            "HomeTeam",
-            "AwayTeam",
-            "Bookmaker",
-            "HomeWinOdds",
-            "DrawOdds",
-            "AwayWinOdds",
-        ],
-    )
-    df = _add_implied_probabilities(df)
-    df.to_csv(OUT_PATH, index=False)
+    df = _add_implied_probabilities(pd.DataFrame(rows, columns=ODDS_COLUMNS))
+    _write_odds(df)
     print(f"  ✓ Odds for {len(games)} games, {len(df)} bookmaker rows → {OUT_PATH}")
     return df
 
@@ -186,5 +214,17 @@ if __name__ == "__main__":
         action="store_true",
         help=f"Bypass the {MAX_AGE_HOURS}h staleness guard and always call the API",
     )
+    parser.add_argument(
+        "--allow-unavailable",
+        action="store_true",
+        help="Clear the live odds snapshot and continue if the odds feed is unavailable",
+    )
     args = parser.parse_args()
-    fetch_upcoming_odds(force=args.force)
+    try:
+        fetch_upcoming_odds(force=args.force)
+    except OddsUnavailable as exc:
+        if not args.allow_unavailable:
+            parser.exit(1, f"Odds refresh failed: {exc}\n")
+        _write_odds(_add_implied_probabilities(pd.DataFrame(columns=ODDS_COLUMNS)))
+        prefix = "::warning::" if os.getenv("GITHUB_ACTIONS") == "true" else "Warning: "
+        print(f"{prefix}{exc} Cleared the live odds snapshot.", file=sys.stderr)
