@@ -1,9 +1,4 @@
 Date,Time,Matchday,HomeTeam,AwayTeam,Status
-2026-11-29,08:00 AM ET,14,Valencia CF,CA Osasuna,TIMED
-2026-11-29,10:15 AM ET,14,RC Deportivo La Coruña,FC Barcelona,TIMED
-2026-11-29,12:30 PM ET,14,RC Celta de Vigo,Villarreal CF,TIMED
-2026-11-29,03:00 PM ET,14,Real Sociedad de Fútbol,Sevilla FC,TIMED
-2026-11-30,03:00 PM ET,14,RCD Espanyol de Barcelona,Getafe CF,TIMED
 2026-12-02,01:00 PM ET,23,Real Sociedad de Fútbol,Real Madrid CF,TIMED
 2026-12-02,03:30 PM ET,23,FC Barcelona,Club Atlético de Madrid,TIMED
 2026-12-04,03:00 PM ET,15,Deportivo Alavés,RCD Espanyol de Barcelona,TIMED
@@ -27,16 +22,16 @@ Date,Time,Matchday,HomeTeam,AwayTeam,Status
 2026-12-13,12:30 PM ET,16,Real Sociedad de Fútbol,Getafe CF,TIMED
 2026-12-13,03:00 PM ET,16,Real Madrid CF,CA Osasuna,TIMED
 2026-12-14,03:00 PM ET,16,RCD Espanyol de Barcelona,RC Celta de Vigo,TIMED
-2026-12-19,07:00 PM ET,17,Athletic Club,Real Betis Balompié,SCHEDULED
+2026-12-19,08:00 AM ET,17,Sevilla FC,Real Racing Club de Santander,TIMED
+2026-12-19,10:15 AM ET,17,Valencia CF,RCD Espanyol de Barcelona,TIMED
+2026-12-19,12:30 PM ET,17,CA Osasuna,Villarreal CF,TIMED
+2026-12-19,03:00 PM ET,17,FC Barcelona,Real Sociedad de Fútbol,TIMED
 2026-12-19,07:00 PM ET,17,Getafe CF,Levante UD,SCHEDULED
-2026-12-19,07:00 PM ET,17,Deportivo Alavés,Elche CF,SCHEDULED
-2026-12-19,07:00 PM ET,17,Valencia CF,RCD Espanyol de Barcelona,SCHEDULED
-2026-12-19,07:00 PM ET,17,CA Osasuna,Villarreal CF,SCHEDULED
-2026-12-19,07:00 PM ET,17,FC Barcelona,Real Sociedad de Fútbol,SCHEDULED
-2026-12-19,07:00 PM ET,17,RC Celta de Vigo,Club Atlético de Madrid,SCHEDULED
-2026-12-19,07:00 PM ET,17,Rayo Vallecano de Madrid,Málaga CF,SCHEDULED
-2026-12-19,07:00 PM ET,17,RC Deportivo La Coruña,Real Madrid CF,SCHEDULED
-2026-12-19,07:00 PM ET,17,Sevilla FC,Real Racing Club de Santander,SCHEDULED
+2026-12-20,08:00 AM ET,17,Rayo Vallecano de Madrid,Málaga CF,TIMED
+2026-12-20,10:15 AM ET,17,RC Celta de Vigo,Club Atlético de Madrid,TIMED
+2026-12-20,12:30 PM ET,17,Deportivo Alavés,Elche CF,TIMED
+2026-12-20,03:00 PM ET,17,RC Deportivo La Coruña,Real Madrid CF,TIMED
+2026-12-21,03:00 PM ET,17,Athletic Club,Real Betis Balompié,TIMED
 2027-01-02,07:00 PM ET,18,Real Madrid CF,Getafe CF,SCHEDULED
 2027-01-02,07:00 PM ET,18,Real Sociedad de Fútbol,CA Osasuna,SCHEDULED
 2027-01-02,07:00 PM ET,18,Levante UD,Valencia CF,SCHEDULED
