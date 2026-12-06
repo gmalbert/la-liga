@@ -1,8 +1,4 @@
 Date,Time,Matchday,HomeTeam,AwayTeam,Status
-2026-12-05,12:30 PM ET,15,Villarreal CF,Real Sociedad de Fútbol,TIMED
-2026-12-05,03:00 PM ET,15,FC Barcelona,RC Celta de Vigo,TIMED
-2026-12-06,08:00 AM ET,15,CA Osasuna,Elche CF,TIMED
-2026-12-06,10:15 AM ET,15,Athletic Club,Real Madrid CF,TIMED
 2026-12-06,12:30 PM ET,15,Getafe CF,Valencia CF,TIMED
 2026-12-06,03:00 PM ET,15,Club Atlético de Madrid,Real Betis Balompié,TIMED
 2026-12-07,03:00 PM ET,15,Sevilla FC,Málaga CF,TIMED
@@ -27,16 +23,16 @@ Date,Time,Matchday,HomeTeam,AwayTeam,Status
 2026-12-20,12:30 PM ET,17,Deportivo Alavés,Elche CF,TIMED
 2026-12-20,03:00 PM ET,17,RC Deportivo La Coruña,Real Madrid CF,TIMED
 2026-12-21,03:00 PM ET,17,Athletic Club,Real Betis Balompié,TIMED
-2027-01-02,07:00 PM ET,18,Real Madrid CF,Getafe CF,SCHEDULED
-2027-01-02,07:00 PM ET,18,Real Sociedad de Fútbol,CA Osasuna,SCHEDULED
-2027-01-02,07:00 PM ET,18,Levante UD,Valencia CF,SCHEDULED
-2027-01-02,07:00 PM ET,18,Real Racing Club de Santander,Athletic Club,SCHEDULED
-2027-01-02,07:00 PM ET,18,Málaga CF,Elche CF,SCHEDULED
-2027-01-02,07:00 PM ET,18,Real Betis Balompié,Deportivo Alavés,SCHEDULED
-2027-01-02,07:00 PM ET,18,RC Celta de Vigo,RC Deportivo La Coruña,SCHEDULED
-2027-01-02,07:00 PM ET,18,RCD Espanyol de Barcelona,FC Barcelona,SCHEDULED
-2027-01-02,07:00 PM ET,18,Villarreal CF,Sevilla FC,SCHEDULED
-2027-01-02,07:00 PM ET,18,Rayo Vallecano de Madrid,Club Atlético de Madrid,SCHEDULED
+2027-01-02,08:00 AM ET,18,Rayo Vallecano de Madrid,Club Atlético de Madrid,TIMED
+2027-01-02,10:15 AM ET,18,Levante UD,Valencia CF,TIMED
+2027-01-02,12:30 PM ET,18,Real Sociedad de Fútbol,CA Osasuna,TIMED
+2027-01-02,03:00 PM ET,18,RCD Espanyol de Barcelona,FC Barcelona,TIMED
+2027-01-03,08:00 AM ET,18,Villarreal CF,Sevilla FC,TIMED
+2027-01-03,10:15 AM ET,18,Real Madrid CF,Getafe CF,TIMED
+2027-01-03,12:30 PM ET,18,Real Racing Club de Santander,Athletic Club,TIMED
+2027-01-03,12:30 PM ET,18,Málaga CF,Elche CF,TIMED
+2027-01-03,03:00 PM ET,18,RC Celta de Vigo,RC Deportivo La Coruña,TIMED
+2027-01-04,03:00 PM ET,18,Real Betis Balompié,Deportivo Alavés,TIMED
 2027-01-09,07:00 PM ET,19,Athletic Club,Villarreal CF,SCHEDULED
 2027-01-09,07:00 PM ET,19,Elche CF,Getafe CF,SCHEDULED
 2027-01-09,07:00 PM ET,19,Real Madrid CF,Levante UD,SCHEDULED
