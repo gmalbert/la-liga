@@ -1,7 +1,6 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh
-2026-12-11,Elche CF,N/A,,,
 2026-12-12,Levante UD,N/A,,,
-2026-12-12,Villarreal CF,Partly cloudy,17.9,0.0,9.3
+2026-12-12,Villarreal CF,Partly cloudy,18.3,0.0,10.2
 2026-12-12,Málaga CF,N/A,,,
 2026-12-12,Real Betis Balompié,N/A,,,
 2026-12-13,Club Atlético de Madrid,N/A,,,
@@ -9,13 +8,13 @@ Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh
 2026-12-13,Real Sociedad de Fútbol,N/A,,,
 2026-12-13,Real Madrid CF,N/A,,,
 2026-12-14,RCD Espanyol de Barcelona,N/A,,,
-2026-12-19,Sevilla FC,Foggy,15.9,0.0,5.6
-2026-12-19,Valencia CF,Partly cloudy,17.5,0.0,19.7
+2026-12-19,Sevilla FC,Partly cloudy,15.7,0.0,10.2
+2026-12-19,Valencia CF,Foggy,16.4,0.13,12.8
 2026-12-19,CA Osasuna,N/A,,,
 2026-12-19,FC Barcelona,N/A,,,
-2026-12-20,Rayo Vallecano de Madrid,Foggy,10.7,0.0,15.0
+2026-12-20,Rayo Vallecano de Madrid,Foggy,11.0,0.0,13.8
 2026-12-20,RC Celta de Vigo,N/A,,,
-2026-12-20,Getafe CF,Foggy,11.5,0.0,16.2
+2026-12-20,Getafe CF,Foggy,11.0,0.0,12.9
 2026-12-20,Deportivo Alavés,N/A,,,
 2026-12-20,RC Deportivo La Coruña,N/A,,,
 2026-12-21,Athletic Club,N/A,,,
