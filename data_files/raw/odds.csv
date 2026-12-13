@@ -1,36 +1,44 @@
 Date,HomeTeam,AwayTeam,Bookmaker,HomeWinOdds,DrawOdds,AwayWinOdds,ImpliedProb_HomeWin,ImpliedProb_Draw,ImpliedProb_AwayWin,BookmakerMargin
-2026-12-13,Atlético Madrid,Valencia,pinnacle,1.38,5.26,8.43,0.7012,0.184,0.1148,3.34
-2026-12-13,Atlético Madrid,Valencia,draftkings,1.36,5.25,8.5,0.7047,0.1826,0.1128,4.34
-2026-12-13,Atlético Madrid,Valencia,betmgm,1.36,5.0,7.75,0.6909,0.1879,0.1212,6.43
-2026-12-13,Deportivo La Coruña,Athletic Bilbao,pinnacle,3.39,3.54,2.21,0.2864,0.2743,0.4393,3.0
-2026-12-13,Deportivo La Coruña,Athletic Bilbao,draftkings,3.3,3.5,2.2,0.2905,0.2739,0.4357,4.33
-2026-12-13,Deportivo La Coruña,Athletic Bilbao,betmgm,3.3,3.4,2.15,0.2853,0.2769,0.4379,6.23
-2026-12-13,Real Sociedad,Getafe,pinnacle,1.57,4.36,5.99,0.6164,0.222,0.1616,3.32
-2026-12-13,Real Sociedad,Getafe,draftkings,1.56,4.3,5.75,0.612,0.222,0.166,4.75
-2026-12-13,Real Sociedad,Getafe,betmgm,1.54,4.2,5.75,0.6118,0.2243,0.1639,6.14
-2026-12-13,Real Madrid,CA Osasuna,pinnacle,1.11,11.21,20.45,0.8671,0.0859,0.0471,3.9
-2026-12-13,Real Madrid,CA Osasuna,draftkings,1.11,10.5,19.0,0.859,0.0908,0.0502,4.88
-2026-12-13,Real Madrid,CA Osasuna,betmgm,1.14,9.75,15.5,0.84,0.0982,0.0618,4.43
-2026-12-14,Espanyol,Celta Vigo,pinnacle,2.65,3.18,2.95,0.3661,0.3051,0.3289,3.08
-2026-12-14,Espanyol,Celta Vigo,draftkings,2.65,3.15,2.85,0.3609,0.3036,0.3355,4.57
-2026-12-14,Espanyol,Celta Vigo,betmgm,2.6,3.2,2.75,0.3626,0.2946,0.3428,6.08
-2026-12-19,Sevilla,Real Racing Club de Santander,pinnacle,1.52,4.69,5.48,0.6244,0.2024,0.1732,5.36
+2026-12-14,Espanyol,Celta Vigo,pinnacle,2.62,3.18,2.99,0.3703,0.3051,0.3245,3.06
+2026-12-14,Espanyol,Celta Vigo,draftkings,2.55,3.15,2.95,0.374,0.3027,0.3233,4.86
+2026-12-14,Espanyol,Celta Vigo,betmgm,2.55,3.2,2.8,0.3693,0.2943,0.3364,6.18
+2026-12-19,Sevilla,Real Racing Club de Santander,pinnacle,1.54,4.81,5.64,0.6277,0.201,0.1714,3.46
+2026-12-19,Sevilla,Real Racing Club de Santander,betmgm,1.53,4.5,5.5,0.618,0.2101,0.1719,5.76
 2026-12-19,Sevilla,Real Racing Club de Santander,draftkings,1.53,4.6,5.25,0.6157,0.2048,0.1794,6.15
-2026-12-19,Valencia,Espanyol,pinnacle,2.21,3.27,3.46,0.432,0.292,0.276,4.73
+2026-12-19,Valencia,Espanyol,pinnacle,2.24,3.33,3.52,0.4331,0.2913,0.2756,3.08
+2026-12-19,Valencia,Espanyol,betmgm,2.2,3.3,3.3,0.4286,0.2857,0.2857,6.06
 2026-12-19,Valencia,Espanyol,draftkings,2.15,3.3,3.4,0.4379,0.2853,0.2769,6.23
-2026-12-19,CA Osasuna,Villarreal,pinnacle,2.83,3.61,2.4,0.3375,0.2646,0.398,4.7
+2026-12-19,CA Osasuna,Villarreal,pinnacle,2.88,3.68,2.43,0.337,0.2637,0.3993,3.05
+2026-12-19,CA Osasuna,Villarreal,betmgm,2.7,3.6,2.4,0.3478,0.2609,0.3913,6.48
 2026-12-19,CA Osasuna,Villarreal,draftkings,2.75,3.65,2.4,0.3449,0.2599,0.3952,5.43
-2026-12-19,Barcelona,Real Sociedad,pinnacle,1.12,10.59,14.81,0.8465,0.0895,0.064,5.48
-2026-12-19,Barcelona,Real Sociedad,draftkings,1.12,10.0,14.0,0.8389,0.094,0.0671,6.43
-2026-12-20,Rayo Vallecano,Málaga,pinnacle,1.65,4.11,4.94,0.5762,0.2313,0.1925,5.18
+2026-12-19,Barcelona,Real Sociedad,pinnacle,1.12,11.01,18.0,0.8591,0.0874,0.0535,3.92
+2026-12-19,Barcelona,Real Sociedad,betmgm,1.15,9.5,13.5,0.829,0.1004,0.0706,4.89
+2026-12-19,Barcelona,Real Sociedad,draftkings,1.12,10.0,15.0,0.8427,0.0944,0.0629,5.95
+2026-12-20,Rayo Vallecano,Málaga,pinnacle,1.67,4.15,4.98,0.5755,0.2316,0.193,4.06
+2026-12-20,Rayo Vallecano,Málaga,betmgm,1.65,4.0,5.0,0.5739,0.2367,0.1894,5.61
 2026-12-20,Rayo Vallecano,Málaga,draftkings,1.65,4.0,4.9,0.5717,0.2358,0.1925,6.01
-2026-12-20,Celta Vigo,Atlético Madrid,pinnacle,4.13,3.55,1.9,0.2306,0.2682,0.5012,5.01
+2026-12-20,Celta Vigo,Atlético Madrid,pinnacle,4.19,3.6,1.92,0.2301,0.2678,0.5021,3.73
+2026-12-20,Celta Vigo,Atlético Madrid,betmgm,4.0,3.5,1.91,0.236,0.2697,0.4943,5.93
 2026-12-20,Celta Vigo,Atlético Madrid,draftkings,4.1,3.5,1.91,0.2316,0.2713,0.4971,5.32
-2026-12-20,Alavés,Elche CF,pinnacle,1.77,3.63,4.75,0.5376,0.2621,0.2003,5.1
+2026-12-20,Alavés,Elche CF,pinnacle,1.79,3.68,4.83,0.5385,0.2619,0.1996,3.74
+2026-12-20,Alavés,Elche CF,betmgm,1.77,3.75,4.33,0.5317,0.251,0.2173,6.26
 2026-12-20,Alavés,Elche CF,draftkings,1.77,3.65,4.6,0.5348,0.2594,0.2058,5.63
-2026-12-20,Getafe,Levante,pinnacle,2.36,3.39,3.04,0.4045,0.2816,0.314,4.77
+2026-12-20,Getafe,Levante,pinnacle,2.44,3.26,3.13,0.3956,0.2961,0.3084,3.61
+2026-12-20,Getafe,Levante,betmgm,2.3,3.3,3.1,0.41,0.2858,0.3042,6.04
 2026-12-20,Getafe,Levante,draftkings,2.3,3.35,3.05,0.4097,0.2813,0.309,6.12
-2026-12-20,Deportivo La Coruña,Real Madrid,pinnacle,8.49,6.09,1.29,0.1114,0.1553,0.7333,5.72
-2026-12-20,Deportivo La Coruña,Real Madrid,draftkings,8.0,6.0,1.3,0.1178,0.1571,0.7251,6.09
-2026-12-21,Athletic Bilbao,Real Betis,pinnacle,2.1,3.69,3.33,0.4546,0.2587,0.2867,4.75
-2026-12-21,Athletic Bilbao,Real Betis,draftkings,2.05,3.55,3.35,0.4567,0.2638,0.2795,6.8
+2026-12-20,Deportivo La Coruña,Real Madrid,pinnacle,9.31,6.2,1.28,0.1023,0.1536,0.7441,5.0
+2026-12-20,Deportivo La Coruña,Real Madrid,betmgm,8.5,5.75,1.31,0.1115,0.1649,0.7236,5.49
+2026-12-20,Deportivo La Coruña,Real Madrid,draftkings,9.0,6.0,1.28,0.1049,0.1574,0.7377,5.9
+2026-12-21,Athletic Bilbao,Real Betis,pinnacle,2.12,3.74,3.37,0.4554,0.2581,0.2865,3.58
+2026-12-21,Athletic Bilbao,Real Betis,draftkings,2.05,3.6,3.4,0.4603,0.2621,0.2775,5.97
+2026-12-21,Athletic Bilbao,Real Betis,betmgm,2.1,3.6,3.3,0.4505,0.2628,0.2867,5.7
+2027-01-02,Rayo Vallecano,Atlético Madrid,pinnacle,4.41,3.93,1.76,0.2161,0.2425,0.5414,4.94
+2027-01-02,Levante,Valencia,pinnacle,2.44,3.46,2.87,0.3913,0.276,0.3327,4.73
+2027-01-02,Real Sociedad,CA Osasuna,pinnacle,1.84,3.89,4.02,0.5179,0.245,0.2371,4.93
+2027-01-02,Espanyol,Barcelona,pinnacle,8.25,6.53,1.27,0.1142,0.1442,0.7416,6.18
+2027-01-03,Villarreal,Sevilla,pinnacle,1.91,3.81,3.8,0.499,0.2502,0.2508,4.92
+2027-01-03,Real Madrid,Getafe,pinnacle,1.09,11.64,20.52,0.872,0.0817,0.0463,5.21
+2027-01-03,Real Racing Club de Santander,Athletic Bilbao,pinnacle,4.17,4.03,1.78,0.2284,0.2364,0.5352,4.97
+2027-01-03,Málaga,Elche CF,pinnacle,2.63,3.56,2.59,0.3631,0.2682,0.3687,4.72
+2027-01-03,Celta Vigo,Deportivo La Coruña,pinnacle,1.79,3.66,4.6,0.5324,0.2604,0.2072,4.93
+2027-01-04,Real Betis,Alavés,pinnacle,1.66,4.17,4.79,0.5732,0.2282,0.1986,5.1
