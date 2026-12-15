@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T03:12:07.863906+00:00",
-  "source_revision": "89582e7b4d74acbf830841c391f69f79dc14d56e",
+  "generated_at": "2026-12-15T03:25:41.792428+00:00",
+  "source_revision": "6e439d252c02a696cb60d21898a5574ea0bf1d3e",
   "league": {
     "key": "la-liga",
     "display_name": "La Liga",
@@ -24,8 +24,8 @@
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 237696,
-      "sha256": "4db615353d5e5ae4c681ff6d95ef2dab1d5110bde999642f8a3455e73c9271ef"
+      "bytes": 237717,
+      "sha256": "60c735eda6e206dcab49cefb911ad6c24d81fbed338d1de941614cc49b2eff0c"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -45,7 +45,7 @@
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 449,
-      "sha256": "7d47a381f8958bcc0e88d73563e8b5aa89831a09d7dc0714f0b24a9e16eb3623"
+      "sha256": "661a206174b4c3cb0bc81c94f078d8aa477e21605ab694c03dbc4068054a899c"
     },
     "teams": {
       "url": "/data/teams.json",
