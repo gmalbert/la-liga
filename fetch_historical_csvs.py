@@ -29,6 +29,9 @@ SEASONS: dict[str, str] = {
     "2324": "2023-24",
     "2425": "2024-25",
     "2526": "2025-26",
+    # Live season — football-data.co.uk keeps updating this file in-season,
+    # which keeps the standings page and rolling model features current.
+    "2627": "2026-27",
 }
 
 BASE_URL = "https://www.football-data.co.uk/mmz4281/{code}/SP1.csv"

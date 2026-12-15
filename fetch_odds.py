@@ -3,12 +3,18 @@
 Saves: data_files/raw/odds.csv
 
 Usage:
-    python fetch_odds.py            # skips if odds.csv < MAX_AGE_HOURS old
-    python fetch_odds.py --force    # always fetch regardless of cache age
+    python fetch_odds.py            # skips if cache is fresh or no fixtures soon
+    python fetch_odds.py --force    # always hits the API
 
 Requires:
     ODDS_API_KEY in .env (free tier: 500 req/month)
     Sign up at https://the-odds-api.com/
+
+Credit-saving behaviour (applied unless --force):
+  1. If odds.csv already covers a fixture inside the horizon window, reuse it.
+     (A mtime TTL cannot work in CI: every Actions run checks out fresh, so
+     every file's mtime is ~now and a stale cache would look fresh forever.)
+  2. If upcoming_fixtures.csv has no games within FIXTURE_HORIZON_DAYS, skip.
 """
 
 from __future__ import annotations
@@ -16,7 +22,6 @@ from __future__ import annotations
 import argparse
 import os
 import sys
-import time
 from tempfile import NamedTemporaryFile
 from pathlib import Path
 
@@ -30,12 +35,9 @@ ODDS_API_KEY  = os.getenv("ODDS_API_KEY", "").strip()
 ODDS_API_BASE = "https://api.the-odds-api.com/v4"
 SPORT_KEY     = "soccer_spain_la_liga"
 
-OUT_PATH = "data_files/raw/odds.csv"
-
-# Skip the API call if the output file is fresher than this many hours.
-# One call per day is sufficient; this prevents duplicate burns from manual
-# re-runs or workflow_dispatch triggers within the same day.
-MAX_AGE_HOURS = 20
+OUT_PATH            = "data_files/raw/odds.csv"
+FIXTURES_PATH       = "data_files/upcoming_fixtures.csv"
+FIXTURE_HORIZON_DAYS = 10  # skip fetch if no fixtures within this many days
 
 # Emit a console warning when monthly quota falls this low.
 QUOTA_WARN_THRESHOLD = 50
@@ -99,13 +101,60 @@ def _request_odds(regions: str, markets: str, bookmakers: str) -> requests.Respo
     return response
 
 
-def _is_fresh(path: str = OUT_PATH, max_age_hours: int = MAX_AGE_HOURS) -> bool:
-    """Return True if *path* exists and was written within *max_age_hours*."""
-    p = Path(path)
+def _cache_covers_upcoming_fixtures() -> bool:
+    """Return True if the cached odds file already has rows inside the fixture horizon.
+
+    Joins on date only: The Odds API team names differ from the fixtures'
+    football-data.org names, but kickoff dates line up (La Liga kickoffs
+    rarely straddle a UTC date boundary, and a date-only join errs on the
+    side of reusing a same-day snapshot).
+    """
+    try:
+        odds = pd.read_csv(OUT_PATH)
+        fixtures = pd.read_csv(FIXTURES_PATH)
+    except Exception:
+        return False
+    if odds.empty or fixtures.empty or "Date" not in odds.columns:
+        return False
+    now = pd.Timestamp.now().normalize()
+    cutoff = now + pd.Timedelta(days=FIXTURE_HORIZON_DAYS)
+    fixture_dates = pd.to_datetime(fixtures.get("Date"), errors="coerce").dropna()
+    window = fixture_dates[(fixture_dates >= now) & (fixture_dates <= cutoff)]
+    if window.empty:
+        return False  # nothing soon; the horizon gate suppresses the fetch anyway
+    cached_dates = set(
+        pd.to_datetime(odds["Date"], errors="coerce").dropna().dt.strftime("%Y-%m-%d")
+    )
+    return any(d.strftime("%Y-%m-%d") in cached_dates for d in window)
+
+
+def _cache_is_fresh() -> bool:
+    """Return True if odds.csv can be reused instead of hitting the API."""
+    p = Path(OUT_PATH)
     if not p.exists():
         return False
-    age_hours = (time.time() - p.stat().st_mtime) / 3600
-    return age_hours < max_age_hours
+    return _cache_covers_upcoming_fixtures()
+
+
+def _has_upcoming_fixtures() -> bool:
+    """Return True if upcoming_fixtures.csv has at least one game within FIXTURE_HORIZON_DAYS."""
+    fp = Path(FIXTURES_PATH)
+    if not fp.exists():
+        return True  # can't tell — proceed with fetch
+    try:
+        df = pd.read_csv(fp)
+        date_col = next(
+            (c for c in df.columns if "date" in c.lower() or c.lower() == "matchdate"),
+            None,
+        )
+        if date_col is None:
+            return True
+        dates = pd.to_datetime(df[date_col], errors="coerce").dropna()
+        now = pd.Timestamp.now()
+        cutoff = now + pd.Timedelta(days=FIXTURE_HORIZON_DAYS)
+        return bool(((dates >= now) & (dates <= cutoff)).any())
+    except Exception:
+        return True  # if anything goes wrong, don't suppress the fetch
 
 
 def fetch_upcoming_odds(
@@ -118,16 +167,23 @@ def fetch_upcoming_odds(
     Fetch upcoming La Liga 1X2 (h2h) odds.
     Returns a DataFrame with one row per game per bookmaker.
 
-    Skips the API call and returns the cached CSV when the file is younger
-    than MAX_AGE_HOURS, unless *force* is True.
+    Skips the API call (and returns cached data or empty DataFrame) when:
+      - force=False and odds.csv already covers a fixture in the horizon, OR
+      - force=False and no fixtures are scheduled within FIXTURE_HORIZON_DAYS.
     """
-    if not force and _is_fresh():
-        age_h = (time.time() - Path(OUT_PATH).stat().st_mtime) / 3600
+    if not force and _cache_is_fresh():
         print(
-            f"  Odds cache is {age_h:.1f}h old (< {MAX_AGE_HOURS}h). "
-            "Skipping API call — use --force to refresh."
+            "  Odds cache already covers an upcoming fixture. "
+            "Skipping API call. Use --force to override."
         )
         return pd.read_csv(OUT_PATH)
+
+    if not force and not _has_upcoming_fixtures():
+        print(
+            f"  No upcoming fixtures within {FIXTURE_HORIZON_DAYS} days. "
+            "Skipping odds fetch (off-season). Use --force to override."
+        )
+        return pd.DataFrame()
 
     resp = _request_odds(regions, markets, bookmakers)
 
@@ -139,7 +195,7 @@ def fetch_upcoming_odds(
         remaining = int(remaining_raw)
         if remaining < QUOTA_WARN_THRESHOLD:
             print(
-                f"  ⚠ WARNING: Only {remaining} Odds API requests remaining this month! "
+                f"  WARNING: Only {remaining} Odds API requests remaining this month! "
                 "Consider running with staleness guard (no --force) until quota resets."
             )
     except (TypeError, ValueError):
@@ -175,7 +231,7 @@ def fetch_upcoming_odds(
 
     df = _add_implied_probabilities(pd.DataFrame(rows, columns=ODDS_COLUMNS))
     _write_odds(df)
-    print(f"  ✓ Odds for {len(games)} games, {len(df)} bookmaker rows → {OUT_PATH}")
+    print(f"  Odds for {len(games)} games, {len(df)} bookmaker rows -> {OUT_PATH}")
     return df
 
 
@@ -212,7 +268,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--force",
         action="store_true",
-        help=f"Bypass the {MAX_AGE_HOURS}h staleness guard and always call the API",
+        help="Bypass the cache-freshness and upcoming-fixtures checks; always call the API",
     )
     parser.add_argument(
         "--allow-unavailable",

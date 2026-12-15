@@ -1,0 +1,8 @@
+# Cloudflare Pages build configuration for the Git-connected Pitch Oracle
+# La Liga project. Pages reads this file for the settings it supports;
+# the build command and root directory are dashboard settings (root `web`,
+# build `npm ci && npm run build`).
+
+name = "pitch-oracle-la-liga"
+compatibility_date = "2026-12-14"
+pages_build_output_dir = "web/dist"

@@ -38,6 +38,19 @@ LA_LIGA_TEAM_MAP: dict[str, str] = {
     "CD Leganes":                    "Leganes",
     "UD Las Palmas":                 "Las Palmas",
     "Real Oviedo":                   "Oviedo",   # may not be in historical data
+    # ── 2026-27 promoted clubs (football-data.org / The Odds API variants
+    #    → co.uk short names as used in the 2627 SP1 history file) ────────
+    "Málaga CF":                     "Malaga",
+    "Malaga CF":                     "Malaga",
+    "Málaga":                        "Malaga",
+    "Malaga":                        "Malaga",
+    "RC Deportivo La Coruña":        "La Coruna",
+    "Deportivo La Coruña":           "La Coruna",
+    "Deportivo La Coruna":           "La Coruna",
+    "Deportivo":                     "La Coruna",
+    "Real Racing Club de Santander": "Santander",
+    "Racing Santander":              "Santander",
+    "Santander":                     "Santander",
     # ── FBref variants → co.uk short names ───────────────────────────────
     "Atlético Madrid":               "Ath Madrid",
     "Atlético de Madrid":            "Ath Madrid",
@@ -56,6 +69,7 @@ LA_LIGA_TEAM_MAP: dict[str, str] = {
     "R. Sociedad":                   "Sociedad",
     "Rayo Vallecano":                "Vallecano",
     "Dep. Alaves":                   "Alaves",
+    "Alavés":                        "Alaves",
     "Alaves":                        "Alaves",
     "Almeria":                       "Almeria",
     "Valladolid":                    "Valladolid",

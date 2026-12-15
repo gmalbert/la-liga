@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-15T03:07:04.664852+00:00",
+  "source_revision": null,
+  "league": {
+    "key": "la-liga",
+    "display_name": "La Liga",
+    "theme": {
+      "primary": "#EF0000",
+      "primary_dark": "#A80000",
+      "sidebar": "#faf5f5",
+      "page": "#ffffff",
+      "border": "#e9dcdc",
+      "muted": "#6b7280"
+    },
+    "logo": "/data/logo.png",
+    "sidebar_logo": "/data/logo.png"
+  },
+  "pages": {
+    "overview": {
+      "url": "/data/overview.json",
+      "bytes": 26106,
+      "sha256": "9b783379a6b6fdc518da19e3875dad115b4f969fc61b41c69f9680da6ba10295"
+    },
+    "predictions": {
+      "url": "/data/predictions.json",
+      "bytes": 237172,
+      "sha256": "6e7dafbea7e4f14ec822e33f0a0dda804b71f0af15d204d29510ff7910100a95"
+    },
+    "standings": {
+      "url": "/data/standings.json",
+      "bytes": 2137,
+      "sha256": "537dae11ed1615b8cf87ff50c41b0ad47cffa3cbfa2edd767b2644a28b4cb878"
+    },
+    "statistics": {
+      "url": "/data/statistics.json",
+      "bytes": 778,
+      "sha256": "ff2c434c111d6b44ec9d3b51f266c9645aea2c249473429d39c81c2d073e7909"
+    },
+    "model-lab": {
+      "url": "/data/model-lab.json",
+      "bytes": 19,
+      "sha256": "9c9729d235cfd4897778afaf5651db6b7e91ca68f8c5d052d66de5e09734d668"
+    },
+    "raw-data": {
+      "url": "/data/raw-data.json",
+      "bytes": 449,
+      "sha256": "46d3d29c5986ac7ca764edb038c6ccdbfab436cf4129f1367eb003fe18ed53b2"
+    },
+    "teams": {
+      "url": "/data/teams.json",
+      "count": 32
+    }
+  }
+}

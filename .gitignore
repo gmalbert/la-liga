@@ -23,6 +23,10 @@ models/*.pkl
 # Logs
 logs/
 
+# Web (React static site - built by Cloudflare Pages, never committed)
+web/node_modules/
+.wrangler/
+
 # OS
 .DS_Store
 Thumbs.db
