@@ -1,15 +1,14 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2026-12-14,RCD Espanyol de Barcelona,Clear,15.9,0.0,8.4,58.0
-2026-12-19,Sevilla FC,Partly cloudy,18.6,0.6,21.6,71.0
-2026-12-19,Valencia CF,Showers,19.8,0.1,28.4,47.0
-2026-12-19,CA Osasuna,Rainy,12.0,3.7,17.2,77.0
-2026-12-19,FC Barcelona,Partly cloudy,15.5,0.0,12.2,50.0
-2026-12-20,Rayo Vallecano de Madrid,Partly cloudy,11.0,0.0,21.7,49.0
-2026-12-20,RC Celta de Vigo,Thunderstorm,12.6,13.7,30.0,68.0
-2026-12-20,Getafe CF,Partly cloudy,11.1,2.8,23.4,49.0
-2026-12-20,Deportivo Alavés,Showers,7.0,13.0,26.2,91.0
-2026-12-20,RC Deportivo La Coruña,Thunderstorm,11.8,13.9,33.7,78.0
-2026-12-21,Athletic Club,Showers,10.2,27.6,21.8,94.0
+2026-12-19,Sevilla FC,Showers,18.2,3.3,23.0,75.0
+2026-12-19,Valencia CF,Partly cloudy,19.1,0.9,22.6,51.0
+2026-12-19,CA Osasuna,Rainy,10.9,2.9,20.5,74.0
+2026-12-19,FC Barcelona,Rainy,15.4,8.7,12.6,64.0
+2026-12-20,Rayo Vallecano de Madrid,Rainy,11.1,0.6,20.2,52.0
+2026-12-20,RC Celta de Vigo,Thunderstorm,13.5,13.4,34.7,65.0
+2026-12-20,Getafe CF,Partly cloudy,11.7,0.0,23.1,51.0
+2026-12-20,Deportivo Alavés,Showers,6.8,16.7,27.7,91.0
+2026-12-20,RC Deportivo La Coruña,Thunderstorm,12.4,17.2,44.7,65.0
+2026-12-21,Athletic Club,Showers,12.6,39.1,24.1,96.0
 2027-01-02,Rayo Vallecano de Madrid,N/A,,,,
 2027-01-02,Levante UD,N/A,,,,
 2027-01-02,Real Sociedad de Fútbol,N/A,,,,
