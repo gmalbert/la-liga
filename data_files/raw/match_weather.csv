@@ -1,14 +1,14 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2026-12-19,Sevilla FC,Showers,18.2,3.3,23.0,75.0
-2026-12-19,Valencia CF,Partly cloudy,19.1,0.9,22.6,51.0
-2026-12-19,CA Osasuna,Rainy,10.9,2.9,20.5,74.0
-2026-12-19,FC Barcelona,Rainy,15.4,8.7,12.6,64.0
-2026-12-20,Rayo Vallecano de Madrid,Rainy,11.1,0.6,20.2,52.0
-2026-12-20,RC Celta de Vigo,Thunderstorm,13.5,13.4,34.7,65.0
-2026-12-20,Getafe CF,Partly cloudy,11.7,0.0,23.1,51.0
-2026-12-20,Deportivo Alavés,Showers,6.8,16.7,27.7,91.0
-2026-12-20,RC Deportivo La Coruña,Thunderstorm,12.4,17.2,44.7,65.0
-2026-12-21,Athletic Club,Showers,12.6,39.1,24.1,96.0
+2026-12-19,Sevilla FC,Showers,19.2,2.5,25.0,68.0
+2026-12-19,Valencia CF,Rainy,21.9,2.7,27.1,47.0
+2026-12-19,CA Osasuna,Rainy,11.5,5.7,31.6,80.0
+2026-12-19,FC Barcelona,Showers,18.4,0.7,17.1,67.0
+2026-12-20,Rayo Vallecano de Madrid,Partly cloudy,12.2,0.0,20.9,49.0
+2026-12-20,RC Celta de Vigo,Showers,13.5,8.1,31.9,68.0
+2026-12-20,Getafe CF,Partly cloudy,12.1,0.0,22.4,49.0
+2026-12-20,Deportivo Alavés,Rainy,9.5,8.8,33.4,88.0
+2026-12-20,RC Deportivo La Coruña,Showers,12.9,10.1,41.0,63.0
+2026-12-21,Athletic Club,Thunderstorm,12.4,44.0,30.4,93.0
 2027-01-02,Rayo Vallecano de Madrid,N/A,,,,
 2027-01-02,Levante UD,N/A,,,,
 2027-01-02,Real Sociedad de Fútbol,N/A,,,,
@@ -19,16 +19,6 @@ Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
 2027-01-03,Málaga CF,N/A,,,,
 2027-01-03,RC Celta de Vigo,N/A,,,,
 2027-01-04,Real Betis Balompié,N/A,,,,
-2027-01-09,Athletic Club,N/A,,,,
-2027-01-09,Elche CF,N/A,,,,
-2027-01-09,Real Madrid CF,N/A,,,,
-2027-01-09,CA Osasuna,N/A,,,,
-2027-01-09,RC Deportivo La Coruña,N/A,,,,
-2027-01-09,Club Atlético de Madrid,N/A,,,,
-2027-01-09,Deportivo Alavés,N/A,,,,
-2027-01-09,Sevilla FC,N/A,,,,
-2027-01-09,RCD Espanyol de Barcelona,N/A,,,,
-2027-01-09,Valencia CF,N/A,,,,
 2027-01-16,Málaga CF,N/A,,,,
 2027-01-16,FC Barcelona,N/A,,,,
 2027-01-16,Villarreal CF,N/A,,,,
