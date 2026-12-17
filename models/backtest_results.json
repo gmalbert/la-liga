@@ -1,9 +1,9 @@
 {
   "n_matches": 4342,
-  "n_bets_placed": 3931,
+  "n_bets_placed": 3932,
   "accuracy": 0.8183,
   "brier_score": 0.3476,
-  "roi_pct": 150.88,
-  "profit_units": 5931.09,
-  "win_rate_bets": 0.8904
+  "roi_pct": 150.82,
+  "profit_units": 5930.09,
+  "win_rate_bets": 0.8901
 }
