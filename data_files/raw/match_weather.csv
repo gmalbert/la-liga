@@ -1,24 +1,19 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2026-12-19,Sevilla FC,Showers,19.0,0.6,20.7,74.0
-2026-12-19,Valencia CF,Partly cloudy,22.0,0.0,28.1,44.0
-2026-12-19,CA Osasuna,Rainy,14.4,5.5,37.5,70.0
-2026-12-19,FC Barcelona,Showers,18.3,1.2,13.0,67.0
-2026-12-20,Rayo Vallecano de Madrid,Partly cloudy,11.9,0.0,16.8,47.0
-2026-12-20,RC Celta de Vigo,Thunderstorm,14.1,5.7,25.8,69.0
-2026-12-20,Getafe CF,Partly cloudy,11.7,0.0,18.6,49.0
-2026-12-20,Deportivo Alavés,Rainy,8.6,39.0,41.0,82.0
-2026-12-20,RC Deportivo La Coruña,Showers,13.1,9.3,36.1,75.0
-2026-12-21,Athletic Club,Rainy,13.9,24.55,24.7,74.0
-2027-01-02,Rayo Vallecano de Madrid,Foggy,9.2,0.0,5.0,94.0
+2026-12-20,RC Celta de Vigo,Showers,13.7,5.9,23.9,64.0
+2026-12-20,Getafe CF,Partly cloudy,12.5,0.0,17.9,49.0
+2026-12-20,Deportivo Alavés,Rainy,9.0,31.12,40.0,82.0
+2026-12-20,RC Deportivo La Coruña,Thunderstorm,12.8,8.9,34.6,71.0
+2026-12-21,Athletic Club,Rainy,12.7,15.3,21.6,64.0
+2027-01-02,Rayo Vallecano de Madrid,Partly cloudy,9.0,0.0,16.5,64.0
 2027-01-02,Levante UD,N/A,,,,
-2027-01-02,Real Sociedad de Fútbol,Rainy,15.6,2.0,26.0,69.0
-2027-01-02,RCD Espanyol de Barcelona,Partly cloudy,17.2,0.0,21.6,61.0
-2027-01-03,Villarreal CF,Partly cloudy,16.8,0.0,25.5,28.0
-2027-01-03,Real Madrid CF,Rainy,8.7,1.03,23.6,44.0
-2027-01-03,Real Racing Club de Santander,Rainy,10.4,2.62,16.9,67.0
-2027-01-03,Málaga CF,Rainy,15.1,4.5,27.0,43.0
-2027-01-03,RC Celta de Vigo,Rainy,10.9,8.33,32.8,75.0
-2027-01-04,Real Betis Balompié,N/A,,,,
+2027-01-02,Real Sociedad de Fútbol,Showers,12.4,48.2,23.4,97.0
+2027-01-02,RCD Espanyol de Barcelona,Rainy,13.4,0.4,11.2,52.0
+2027-01-03,Villarreal CF,Partly cloudy,17.5,0.0,20.5,59.0
+2027-01-03,Real Madrid CF,Partly cloudy,10.9,0.0,18.3,64.0
+2027-01-03,Real Racing Club de Santander,Showers,12.5,20.4,31.4,91.0
+2027-01-03,Málaga CF,Partly cloudy,17.3,0.0,21.7,45.0
+2027-01-03,RC Celta de Vigo,Partly cloudy,14.0,0.0,12.5,81.0
+2027-01-04,Real Betis Balompié,Clear,16.9,0.0,11.7,36.0
 2027-01-08,Elche CF,N/A,,,,
 2027-01-09,Club Atlético de Madrid,N/A,,,,
 2027-01-09,RC Deportivo La Coruña,N/A,,,,
