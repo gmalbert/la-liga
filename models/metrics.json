@@ -1,7 +1,7 @@
 {
-  "accuracy": 0.5535,
-  "f1_macro": 0.4713,
-  "log_loss": 0.9494,
+  "accuracy": 0.5478,
+  "f1_macro": 0.4679,
+  "log_loss": 0.9526,
   "n_train": 3473,
   "n_test": 869,
   "feature_cols": [

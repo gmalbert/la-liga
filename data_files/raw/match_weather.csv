@@ -1,19 +1,15 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2026-12-20,RC Celta de Vigo,Showers,13.7,5.9,23.9,64.0
-2026-12-20,Getafe CF,Partly cloudy,12.5,0.0,17.9,49.0
-2026-12-20,Deportivo Alavés,Rainy,9.0,31.12,40.0,82.0
-2026-12-20,RC Deportivo La Coruña,Thunderstorm,12.8,8.9,34.6,71.0
-2026-12-21,Athletic Club,Rainy,12.7,15.3,21.6,64.0
-2027-01-02,Rayo Vallecano de Madrid,Partly cloudy,9.0,0.0,16.5,64.0
+2026-12-21,Athletic Club,Rainy,12.2,15.8,21.1,68.0
+2027-01-02,Rayo Vallecano de Madrid,Partly cloudy,5.7,0.0,8.8,63.0
 2027-01-02,Levante UD,N/A,,,,
-2027-01-02,Real Sociedad de Fútbol,Showers,12.4,48.2,23.4,97.0
-2027-01-02,RCD Espanyol de Barcelona,Rainy,13.4,0.4,11.2,52.0
-2027-01-03,Villarreal CF,Partly cloudy,17.5,0.0,20.5,59.0
-2027-01-03,Real Madrid CF,Partly cloudy,10.9,0.0,18.3,64.0
-2027-01-03,Real Racing Club de Santander,Showers,12.5,20.4,31.4,91.0
-2027-01-03,Málaga CF,Partly cloudy,17.3,0.0,21.7,45.0
-2027-01-03,RC Celta de Vigo,Partly cloudy,14.0,0.0,12.5,81.0
-2027-01-04,Real Betis Balompié,Clear,16.9,0.0,11.7,36.0
+2027-01-02,Real Sociedad de Fútbol,Showers,9.0,5.4,18.2,74.0
+2027-01-02,RCD Espanyol de Barcelona,Partly cloudy,11.0,0.0,12.8,33.0
+2027-01-03,Villarreal CF,Partly cloudy,11.8,0.0,13.8,61.0
+2027-01-03,Real Madrid CF,Snowy,5.5,7.6,17.3,89.0
+2027-01-03,Real Racing Club de Santander,Showers,9.9,16.8,34.3,89.0
+2027-01-03,Málaga CF,Rainy,15.9,2.4,16.2,44.0
+2027-01-03,RC Celta de Vigo,Showers,13.7,44.8,18.0,94.0
+2027-01-04,Real Betis Balompié,Rainy,15.2,2.0,17.5,75.0
 2027-01-08,Elche CF,N/A,,,,
 2027-01-09,Club Atlético de Madrid,N/A,,,,
 2027-01-09,RC Deportivo La Coruña,N/A,,,,
