@@ -1,5 +1,4 @@
 Date,Time,Matchday,HomeTeam,AwayTeam,Status
-2026-12-21,03:00 PM ET,17,Athletic Club,Real Betis Balompié,TIMED
 2027-01-02,08:00 AM ET,18,Rayo Vallecano de Madrid,Club Atlético de Madrid,TIMED
 2027-01-02,10:15 AM ET,18,Levante UD,Valencia CF,TIMED
 2027-01-02,12:30 PM ET,18,Real Sociedad de Fútbol,CA Osasuna,TIMED
@@ -13,10 +12,10 @@ Date,Time,Matchday,HomeTeam,AwayTeam,Status
 2027-01-08,03:00 PM ET,19,Elche CF,Getafe CF,TIMED
 2027-01-09,08:00 AM ET,19,Club Atlético de Madrid,Real Racing Club de Santander,TIMED
 2027-01-09,10:15 AM ET,19,RC Deportivo La Coruña,Rayo Vallecano de Madrid,TIMED
-2027-01-09,12:30 PM ET,19,Valencia CF,Málaga CF,TIMED
 2027-01-09,03:00 PM ET,19,Real Madrid CF,Levante UD,TIMED
 2027-01-10,08:00 AM ET,19,Deportivo Alavés,Real Sociedad de Fútbol,TIMED
 2027-01-10,10:15 AM ET,19,RCD Espanyol de Barcelona,Real Betis Balompié,TIMED
+2027-01-10,10:15 AM ET,19,Valencia CF,Málaga CF,TIMED
 2027-01-10,12:30 PM ET,19,Athletic Club,Villarreal CF,TIMED
 2027-01-10,03:00 PM ET,19,CA Osasuna,FC Barcelona,TIMED
 2027-01-11,03:00 PM ET,19,Sevilla FC,RC Celta de Vigo,TIMED
