@@ -1,14 +1,14 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2027-01-02,Rayo Vallecano de Madrid,Rainy,6.9,1.6,17.3,79.0
+2027-01-02,Rayo Vallecano de Madrid,Rainy,10.2,1.8,16.4,95.0
 2027-01-02,Levante UD,N/A,,,,
-2027-01-02,Real Sociedad de Fútbol,Showers,13.5,10.6,23.5,66.0
-2027-01-02,RCD Espanyol de Barcelona,Partly cloudy,11.1,0.0,20.5,58.0
-2027-01-03,Villarreal CF,Rainy,17.1,1.4,27.5,63.0
-2027-01-03,Real Madrid CF,Showers,10.5,22.0,30.3,98.0
-2027-01-03,Real Racing Club de Santander,Showers,14.0,15.4,17.5,94.0
-2027-01-03,Málaga CF,Showers,15.3,6.2,22.5,76.0
-2027-01-03,RC Celta de Vigo,Showers,14.0,38.2,23.9,92.0
-2027-01-04,Real Betis Balompié,Showers,15.3,4.4,23.3,58.0
+2027-01-02,Real Sociedad de Fútbol,Rainy,9.1,7.8,9.1,94.0
+2027-01-02,RCD Espanyol de Barcelona,Rainy,12.5,2.0,10.6,62.0
+2027-01-03,Villarreal CF,Rainy,12.6,0.8,5.3,85.0
+2027-01-03,Real Madrid CF,Rainy,10.5,0.2,20.5,89.0
+2027-01-03,Real Racing Club de Santander,Rainy,14.6,1.2,17.5,86.0
+2027-01-03,Málaga CF,Foggy,19.6,0.0,17.2,62.0
+2027-01-03,RC Celta de Vigo,Showers,15.1,23.4,15.8,98.0
+2027-01-04,Real Betis Balompié,Partly cloudy,18.5,0.0,8.1,78.0
 2027-01-08,Elche CF,N/A,,,,
 2027-01-09,Club Atlético de Madrid,N/A,,,,
 2027-01-09,RC Deportivo La Coruña,N/A,,,,
