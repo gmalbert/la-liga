@@ -1,24 +1,24 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2027-01-02,Rayo Vallecano de Madrid,Rainy,10.5,0.3,25.6,81.0
+2027-01-02,Rayo Vallecano de Madrid,Partly cloudy,9.7,0.0,18.7,85.0
 2027-01-02,Levante UD,N/A,,,,
-2027-01-02,Real Sociedad de Fútbol,Showers,9.0,30.5,12.1,95.0
-2027-01-02,RCD Espanyol de Barcelona,Rainy,16.0,0.0,19.5,53.0
-2027-01-03,Villarreal CF,Partly cloudy,15.8,0.0,21.8,38.0
-2027-01-03,Real Madrid CF,Rainy,10.7,3.0,22.4,67.0
-2027-01-03,Real Racing Club de Santander,Rainy,10.1,6.8,19.5,65.0
-2027-01-03,Málaga CF,Rainy,17.5,4.8,29.3,46.0
-2027-01-03,RC Celta de Vigo,Showers,12.2,3.1,28.1,62.0
-2027-01-04,Real Betis Balompié,Partly cloudy,14.0,0.0,7.6,58.0
+2027-01-02,Real Sociedad de Fútbol,Showers,10.4,36.3,12.3,93.0
+2027-01-02,RCD Espanyol de Barcelona,Partly cloudy,15.8,0.0,17.7,54.0
+2027-01-03,Villarreal CF,Partly cloudy,23.7,0.0,27.5,26.0
+2027-01-03,Real Madrid CF,Rainy,15.1,2.4,23.7,42.0
+2027-01-03,Real Racing Club de Santander,Rainy,11.3,0.5,11.3,73.0
+2027-01-03,Málaga CF,Partly cloudy,18.8,0.0,16.0,73.0
+2027-01-03,RC Celta de Vigo,Rainy,16.0,22.8,25.1,70.0
+2027-01-04,Real Betis Balompié,Foggy,18.8,0.0,12.7,83.0
 2027-01-08,Elche CF,N/A,,,,
-2027-01-09,Club Atlético de Madrid,Foggy,6.3,0.0,4.9,94.0
-2027-01-09,RC Deportivo La Coruña,Rainy,13.1,10.0,20.0,80.0
-2027-01-09,Real Madrid CF,Foggy,7.4,0.0,4.9,91.0
-2027-01-10,Deportivo Alavés,Rainy,9.0,0.6,8.9,78.0
-2027-01-10,RCD Espanyol de Barcelona,Partly cloudy,13.2,0.0,7.0,60.0
-2027-01-10,Valencia CF,Partly cloudy,15.0,0.0,6.3,55.0
-2027-01-10,Athletic Club,Rainy,12.9,2.0,16.3,76.0
-2027-01-10,CA Osasuna,Rainy,9.1,0.8,8.1,81.0
-2027-01-11,Sevilla FC,Clear,17.7,0.0,19.5,38.0
+2027-01-09,Club Atlético de Madrid,Clear,13.0,0.0,6.1,70.0
+2027-01-09,RC Deportivo La Coruña,Rainy,16.4,0.2,10.8,75.0
+2027-01-09,Real Madrid CF,Clear,13.4,0.0,4.7,69.0
+2027-01-10,Deportivo Alavés,Foggy,12.7,0.0,5.9,86.0
+2027-01-10,RCD Espanyol de Barcelona,Foggy,17.0,0.0,8.3,70.0
+2027-01-10,Valencia CF,Partly cloudy,14.6,0.0,6.7,83.0
+2027-01-10,Athletic Club,Foggy,15.9,0.0,8.1,74.0
+2027-01-10,CA Osasuna,Foggy,14.3,0.0,10.8,77.0
+2027-01-11,Sevilla FC,Foggy,15.6,0.0,9.7,87.0
 2027-01-16,Málaga CF,N/A,,,,
 2027-01-16,FC Barcelona,N/A,,,,
 2027-01-16,Villarreal CF,N/A,,,,
