@@ -1,33 +1,32 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2027-01-02,Rayo Vallecano de Madrid,Partly cloudy,11.4,0.0,22.5,77.0
 2027-01-02,Levante UD,N/A,,,,
-2027-01-02,Real Sociedad de Fútbol,Rainy,13.3,23.2,25.3,68.0
-2027-01-02,RCD Espanyol de Barcelona,Partly cloudy,17.6,0.0,25.8,49.0
-2027-01-03,Villarreal CF,Rainy,16.5,3.8,14.1,33.0
-2027-01-03,Real Madrid CF,Rainy,12.0,13.6,19.8,94.0
-2027-01-03,Real Racing Club de Santander,Rainy,11.6,36.52,39.5,83.0
-2027-01-03,Málaga CF,Partly cloudy,19.2,0.0,27.6,65.0
-2027-01-03,RC Celta de Vigo,Rainy,15.4,33.9,28.6,93.0
-2027-01-04,Real Betis Balompié,Partly cloudy,21.1,0.0,14.8,51.0
+2027-01-02,Real Sociedad de Fútbol,Rainy,13.3,32.78,25.8,79.0
+2027-01-02,RCD Espanyol de Barcelona,Partly cloudy,18.8,0.0,23.9,45.0
+2027-01-03,Villarreal CF,Partly cloudy,15.3,0.0,13.4,36.0
+2027-01-03,Real Madrid CF,Rainy,9.2,3.4,15.9,82.0
+2027-01-03,Real Racing Club de Santander,Rainy,15.2,20.3,53.4,81.0
+2027-01-03,Málaga CF,Partly cloudy,18.7,0.0,23.7,48.0
+2027-01-03,RC Celta de Vigo,Rainy,15.4,28.1,23.9,91.0
+2027-01-04,Real Betis Balompié,Partly cloudy,20.9,0.0,14.2,58.0
 2027-01-08,Elche CF,N/A,,,,
-2027-01-09,Club Atlético de Madrid,Partly cloudy,12.1,0.0,6.4,77.0
-2027-01-09,RC Deportivo La Coruña,Rainy,16.2,0.2,7.5,91.0
-2027-01-09,Real Madrid CF,Foggy,12.2,0.0,3.6,78.0
-2027-01-10,Deportivo Alavés,Foggy,11.8,0.0,9.1,83.0
-2027-01-10,RCD Espanyol de Barcelona,Partly cloudy,15.8,0.0,8.1,54.0
-2027-01-10,Valencia CF,Partly cloudy,18.7,0.0,9.0,66.0
-2027-01-10,Athletic Club,Partly cloudy,15.3,0.0,7.7,80.0
-2027-01-10,CA Osasuna,Partly cloudy,12.2,0.0,3.8,76.0
-2027-01-11,Sevilla FC,Foggy,15.0,0.0,4.6,82.0
+2027-01-09,Club Atlético de Madrid,Partly cloudy,14.6,0.0,9.2,66.0
+2027-01-09,RC Deportivo La Coruña,Rainy,15.5,3.4,7.3,96.0
+2027-01-09,Real Madrid CF,Partly cloudy,14.5,0.0,5.6,67.0
+2027-01-10,Deportivo Alavés,Foggy,10.7,0.0,5.0,82.0
+2027-01-10,RCD Espanyol de Barcelona,Partly cloudy,12.5,0.0,4.0,72.0
+2027-01-10,Valencia CF,Foggy,13.9,0.0,10.2,78.0
+2027-01-10,Athletic Club,Partly cloudy,11.8,0.0,6.5,67.0
+2027-01-10,CA Osasuna,Partly cloudy,9.9,0.0,9.0,71.0
+2027-01-11,Sevilla FC,Partly cloudy,18.3,0.0,10.6,71.0
 2027-01-15,Levante UD,N/A,,,,
-2027-01-16,Villarreal CF,Partly cloudy,15.6,0.0,12.0,54.0
-2027-01-16,Club Atlético de Madrid,Partly cloudy,10.8,0.0,8.6,41.0
-2027-01-16,Real Betis Balompié,Rainy,17.0,0.3,11.7,46.0
-2027-01-16,Málaga CF,Rainy,17.1,0.08,8.4,55.0
-2027-01-17,Getafe CF,N/A,,,,
-2027-01-17,FC Barcelona,N/A,,,,
-2027-01-17,Rayo Vallecano de Madrid,N/A,,,,
-2027-01-17,RC Celta de Vigo,N/A,,,,
+2027-01-16,Villarreal CF,Partly cloudy,16.1,0.0,10.4,70.0
+2027-01-16,Club Atlético de Madrid,Rainy,13.6,0.6,4.8,76.0
+2027-01-16,Real Betis Balompié,Partly cloudy,17.3,0.0,5.9,79.0
+2027-01-16,Málaga CF,Foggy,19.4,0.0,12.7,56.0
+2027-01-17,Getafe CF,Rainy,13.6,0.9,21.6,67.0
+2027-01-17,FC Barcelona,Foggy,14.2,0.0,9.0,58.0
+2027-01-17,Rayo Vallecano de Madrid,Rainy,13.3,0.9,19.6,67.0
+2027-01-17,RC Celta de Vigo,Showers,14.2,32.7,22.6,92.0
 2027-01-18,Real Racing Club de Santander,N/A,,,,
 2027-01-23,Real Madrid CF,N/A,,,,
 2027-01-23,Getafe CF,N/A,,,,
